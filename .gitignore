@@ -1,0 +1,9 @@
+output/
+*.pdb
+*.json
+*.json.xz
+!package.json
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
