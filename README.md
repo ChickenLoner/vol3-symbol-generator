@@ -1,5 +1,7 @@
 # vol3-symbol-generator
 
+![vol3-symbol-generator banner](banner.png)
+
 Generate [Volatility 3](https://github.com/volatilityfoundation/volatility3) ISF symbol files for memory dumps when pre-built symbols aren't available.
 
 Supports **Windows** (PDB → ISF) and **Linux** (DWARF → ISF via Docker).
